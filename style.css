@@ -1,0 +1,313 @@
+@import url('https://fonts.cdnfonts.com/css/proxima-nova-condensed');
+
+html
+{
+    scroll-behavior: smooth;
+}
+
+body
+{
+    background-color :black;
+    padding: 20px 50px;
+    margin: 0px;
+    font-family: 'Proxima Nova Condensed', sans-serif;
+}
+
+a
+{
+    text-decoration: none;
+}
+
+nav
+{
+    align-items: center;
+    margin-top: -20px;
+    padding: 0px 50px 0px 50px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    position: fixed;
+    top: 10;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav .links
+{
+    width: 44%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3px;
+    margin-right: 100PX;
+}
+
+nav a
+{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 18px;
+    color:#666666;
+    text-decoration: none;
+    letter-spacing: 3px;
+    height: 15px;
+    transition: .2s;
+}
+
+nav a:active
+{
+        color: white;
+    text-decoration: line-through red;
+}
+
+nav a:hover
+{
+    color: white;
+}
+
+header
+{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    gap: 10px;
+    margin-bottom: 100px;
+}
+
+header a
+{
+    width: 20%;
+    height: 450px;
+    background-size:cover;
+    background-repeat: no-repeat;
+    align-content: end;
+    text-align: center;
+    transition: .5S;
+    filter: grayscale(.9);
+    color: white;
+    padding-bottom: 50px;
+}
+
+header a:hover
+{
+    width: 25%;
+    height: 600px;
+    align-content: end;
+    padding: 20px;
+    text-align: left;
+    transform: scale(.5s);
+    margin-top: -50px;
+    filter: grayscale(0);
+}
+
+header a span:hover
+{
+    color: #ea611e;
+}
+
+.career
+{
+    width: 15%;
+    height: 450px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    transition: .5s;
+    filter: grayscale(.7);
+}
+
+.career video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-height: 1000px;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+.career .content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding-top: 35vh;
+}
+
+.ursu
+{
+    background-image: url(images/brand_ursu.jpg);
+}
+
+
+.erakulis
+{
+    background-image: url(images/brand_erakulis.jpg);
+}
+
+.frag
+{
+    background-image: url(images/brand_fragrances.jpg);
+}
+
+.under
+{
+    background-image: url(images/brand_underwear.jpg);
+}
+
+.foot
+{
+    background-image: url(images/brand_footwear.jpg);
+}
+
+.videos
+{
+    padding: 0px;
+    margin-left: -50px;
+    width: 106.65%;
+    margin-bottom: 150px;
+}
+
+form
+{
+    color: white;
+    background-color: #0b0b0b;
+    width: 900px;
+    justify-self: center;
+    height: 550px;
+    align-content: center;
+    justify-items: center;
+    text-align: center;
+    line-break: 10px;
+    line-height: 20px;
+}
+
+form h1
+{
+    letter-spacing: 5px;
+}
+
+form p
+{
+    font-size: 18px;
+}
+
+form .radio
+{
+accent-color: #ff671f;
+}
+
+form .email
+{
+    background-color: transparent;
+    width: 43%;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 16px;
+    color: white;
+
+}
+
+form .btn
+{
+    background-color:#ea611e;
+    width: 48%;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 3px;
+    transition: .1s;
+}
+
+form .btn:hover
+{
+    background-color: #f54f00;
+    cursor:pointer;
+}
+
+.social
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 300px;
+}
+
+.social a
+{
+    margin-left: 20px;
+    color: #b2aca4;
+    font-size: 20px;
+    transition: .2s;
+}
+
+.social a:hover
+{
+    color: #f54f00;
+}
+
+#Partners h1
+{
+    color: white;
+}
+
+table
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 200px;
+}
+
+table tr td
+{
+    border: .5px solid #f54e0017;
+    border-bottom: 0px;
+    border-top: 0px;
+
+}
+
+table tr img {
+    width: 150px;
+    filter: grayscale(100%);
+    opacity: .5;
+    transition: 0.4s ease;
+    }
+
+table tr img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+footer
+{
+    color:#666666;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+}
+hr
+{
+    width: 113.1%;
+    margin-left: -10%;
+    filter: grayscale(100%);
+    opacity: .05;
+}
+footer a
+{
+    color:#666666;
+    transition: .2s;
+}
+
+footer a:hover
+{
+    color: white;
+}
